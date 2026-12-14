@@ -6,8 +6,8 @@ def home(request):
     # return HttpResponse("This is home page")
 
 #  data = {
-#     "name": "Soumya"
-#     "desc": "My Name"
+#     "name": "home page"
+#     "desc": "home desc"
 #  }
 #  return JsonResponse(data)
 
