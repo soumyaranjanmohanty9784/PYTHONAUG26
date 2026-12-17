@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Home - TechBlog</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-50">
+
+    <!-- Navbar -->
+    <nav class="bg-slate-900 text-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+
+            <h1 class="text-2xl font-bold text-purple-400">
+                TechBlog
+            </h1>
+
+            <div class="space-x-8">
+                <a href="/" class="hover:text-purple-400">Home</a>
+                <a href="/blogs/" class="hover:text-purple-400">Blogs</a>
+            </div>
+
+        </div>
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-slate-900 to-purple-900 text-white py-24">
+
+        <div class="max-w-7xl mx-auto px-6 text-center">
+
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">
+                Welcome to Our Blog
+            </h1>
+
+            <p class="text-lg text-gray-300 max-w-2xl mx-auto mb-8">
+                Discover amazing articles about programming,
+                technology, web development and innovation.
+            </p>
+
+            <a href="/blogs/"
+               class="bg-purple-500 hover:bg-purple-600 px-8 py-3 rounded-lg font-semibold transition">
+                Explore Blogs
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Latest Blogs -->
+    <section class="max-w-7xl mx-auto px-6 py-16">
+
+        <div class="flex justify-between items-center mb-10">
+
+            <div>
+                <h2 class="text-3xl font-bold text-gray-800">
+                    Latest Blog Posts
+                </h2>
+
+                <p class="text-gray-500 mt-2">
+                    Explore our latest articles.
+                </p>
+            </div>
+
+            <a href="/blogs/"
+               class="text-purple-600 font-semibold hover:underline">
+                View All →
+            </a>
+
+        </div>
+
+
+        <!-- Blog Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            {% for blog in blogs %}
+
+            <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl hover:-translate-y-2 transition duration-300">
+
+                <img src="{{ blog.image }}"
+                     alt="{{ blog.title }}"
+                     class="w-full h-56 object-cover">
+
+                <div class="p-6">
+
+                    <span class="bg-purple-100 text-purple-700 px-3 py-1 rounded-full text-sm">
+                        {{ blog.category }}
+                    </span>
+
+                    <h2 class="text-xl font-bold text-gray-800 mt-4 mb-3">
+                        {{ blog.title }}
+                    </h2>
+
+                    <p class="text-gray-500 text-sm mb-5">
+                        By {{ blog.author }}
+                    </p>
+
+                    <a href="/blog/{{ blog.id }}/"
+                       class="inline-block bg-purple-600 hover:bg-purple-700 text-white px-5 py-2 rounded-lg transition">
+                        Read More →
+                    </a>
+
+                </div>
+
+            </div>
+
+            {% endfor %}
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-gray-400 text-center py-6">
+
+        <p>
+            © 2026 TechBlog. All Rights Reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>
