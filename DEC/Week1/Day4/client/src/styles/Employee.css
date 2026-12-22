@@ -1,0 +1,352 @@
+
+@import "tailwindcss";
+
+/*  PAGE */
+
+.employee-page {
+  @apply min-h-screen bg-slate-100 p-4 md:p-8;
+}
+
+.employee-container {
+  @apply max-w-7xl mx-auto;
+}
+
+.employee-header {
+  @apply flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-8;
+}
+
+.employee-heading {
+  @apply text-2xl md:text-3xl font-bold text-slate-800;
+}
+
+.employee-subheading {
+  @apply text-sm text-slate-500 mt-1;
+}
+
+/* BUTTONS */
+
+.primary-btn {
+  @apply flex items-center justify-center gap-2 bg-indigo-600 text-white px-5 py-3 rounded-xl font-semibold shadow-sm hover:bg-indigo-700 transition;
+}
+
+.refresh-btn {
+  @apply flex items-center gap-2 border border-slate-300 px-4 py-2 rounded-lg text-sm font-semibold text-slate-600 hover:bg-slate-50 disabled:opacity-50;
+}
+
+.show-more-btn {
+  @apply flex items-center justify-center gap-2 rounded-lg bg-indigo-600 px-5 py-2 text-sm font-semibold text-white transition hover:bg-indigo-700 disabled:opacity-50;
+}
+
+/*  STATISTICS  */
+
+.stats-grid {
+  @apply grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-5 mb-8;
+}
+
+.stats-card {
+  @apply bg-white rounded-xl border border-slate-200 p-6 shadow-sm;
+}
+
+.stats-content {
+  @apply flex items-center justify-between;
+}
+
+.stats-title {
+  @apply text-sm text-slate-500 font-medium;
+}
+
+.stats-value {
+  @apply text-3xl font-bold text-slate-800 mt-2;
+}
+
+.stats-icon {
+  @apply rounded-full p-4;
+}
+
+.stats-icon-indigo {
+  @apply bg-indigo-100 text-indigo-600;
+}
+
+.stats-icon-blue {
+  @apply bg-blue-100 text-blue-600;
+}
+
+.stats-icon-pink {
+  @apply bg-pink-100 text-pink-600;
+}
+
+.stats-icon-orange {
+  @apply bg-orange-100 text-orange-600;
+}
+
+/* EMPLOYEE TABLE  */
+
+.employee-table-card {
+  @apply bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden;
+}
+
+.employee-toolbar {
+  @apply flex flex-col md:flex-row justify-between items-start md:items-center gap-4 p-5 border-b border-slate-100;
+}
+
+.table-heading {
+  @apply text-xl font-bold text-slate-800;
+}
+
+.table-wrapper {
+  @apply overflow-x-auto;
+}
+
+.employee-table {
+  @apply w-full min-w-[900px] text-left;
+}
+
+.employee-th {
+  @apply bg-slate-50 text-sm uppercase text-slate-500 px-6 py-4 font-semibold;
+}
+
+.employee-th-center {
+  @apply text-center;
+}
+
+.employee-td {
+  @apply px-6 py-4 text-sm text-slate-600 border-b border-slate-100;
+}
+
+.employee-row {
+  @apply transition hover:bg-slate-50;
+}
+
+/*  SEARCH  */
+
+.search-wrapper {
+  @apply relative w-full md:w-96;
+}
+
+.search-icon {
+  @apply absolute left-3 top-3 text-slate-400;
+}
+
+.employee-search {
+  @apply w-full border border-slate-300 rounded-lg py-2.5 pl-10 pr-4 outline-none transition focus:border-indigo-500 focus:ring-2 focus:ring-indigo-100;
+}
+
+/* EMPLOYEE INFO */
+
+.employee-info {
+  @apply flex items-center gap-3;
+}
+
+.employee-avatar {
+  @apply flex h-10 w-10 items-center justify-center rounded-full bg-indigo-100 font-bold uppercase text-indigo-600;
+}
+
+.employee-name {
+  @apply font-semibold text-slate-800;
+}
+
+.salary-text {
+  @apply font-bold text-emerald-600;
+}
+
+/* GENDER */
+
+.gender-badge {
+  @apply rounded-full px-3 py-1 text-xs font-semibold capitalize;
+}
+
+.gender-male {
+  @apply bg-blue-100 text-blue-700;
+}
+
+.gender-female {
+  @apply bg-pink-100 text-pink-700;
+}
+
+.gender-other {
+  @apply bg-purple-100 text-purple-700;
+}
+
+/* ACTIONS */
+
+.employee-actions {
+  @apply flex items-center justify-center gap-2;
+}
+
+.edit-btn {
+  @apply rounded-lg bg-blue-50 p-2 text-blue-600 transition hover:bg-blue-600 hover:text-white;
+}
+
+.delete-btn {
+  @apply rounded-lg bg-red-50 p-2 text-red-600 transition hover:bg-red-600 hover:text-white;
+}
+
+/* EMPTY / LOADING / ERROR */
+
+.empty-state {
+  @apply px-6 py-12 text-center;
+}
+
+.empty-icon {
+  @apply mx-auto mb-3 text-slate-300;
+}
+
+.empty-title {
+  @apply font-semibold text-slate-500;
+}
+
+.empty-description {
+  @apply mt-1 text-sm text-slate-400;
+}
+
+.loading-text {
+  @apply px-6 py-10 text-center text-slate-500;
+}
+
+.error-message {
+  @apply m-5 rounded-lg border border-red-200 bg-red-50 p-4 text-sm text-red-600;
+}
+
+
+/* PAGINATION */
+
+
+.pagination-area {
+  @apply flex flex-col sm:flex-row items-center justify-between gap-3 border-t border-slate-100 p-5;
+}
+
+.pagination-text {
+  @apply text-sm text-slate-500;
+}
+
+.pagination-actions {
+  @apply flex gap-3;
+}
+
+
+/* COMMON MODAL */
+
+
+.modal-overlay {
+  @apply fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-4;
+}
+
+.modal-box {
+  @apply bg-white w-full max-w-lg rounded-2xl shadow-2xl p-6 max-h-[90vh] overflow-y-auto;
+}
+
+.modal-header {
+  @apply flex justify-between items-center mb-6;
+}
+
+.modal-title {
+  @apply text-xl font-bold text-slate-800;
+}
+
+.close-btn {
+  @apply text-slate-500 hover:text-red-600 text-xl;
+}
+
+
+/* ADD / EDIT MODAL HEADER */
+
+
+.modal-header-colored {
+  @apply flex items-center justify-between bg-indigo-600 text-white rounded-xl px-5 py-4 -mx-6 -mt-6 mb-6;
+}
+
+.modal-heading-group {
+  @apply flex items-center gap-3;
+}
+
+.modal-heading-icon {
+  @apply rounded-xl bg-white/20 p-2;
+}
+
+.modal-title-white {
+  @apply text-white;
+}
+
+.modal-subtitle {
+  @apply text-sm text-indigo-100 mt-1;
+}
+
+.modal-close {
+  @apply rounded-lg p-2 text-white transition hover:bg-white/20 disabled:opacity-50;
+}
+
+/* FOR FORM */
+
+.employee-form {
+  @apply space-y-4;
+}
+
+.form-group {
+  @apply space-y-2;
+}
+
+.form-label {
+  @apply block text-sm font-semibold text-slate-700;
+}
+
+.form-input {
+  @apply w-full border border-slate-300 rounded-xl px-4 py-3 outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500;
+}
+
+.form-select {
+  @apply w-full border border-slate-300 rounded-xl px-4 py-3 bg-white outline-none focus:ring-2 focus:ring-indigo-500;
+}
+
+.form-grid {
+  @apply grid grid-cols-1 sm:grid-cols-2 gap-4;
+}
+
+/* INPUT ICONS */
+
+.input-icon-wrapper {
+  @apply relative;
+}
+
+.input-icon {
+  @apply absolute left-3 top-1/2 -translate-y-1/2 text-slate-400;
+}
+
+.form-input-icon {
+  @apply pl-10;
+}
+
+/* FORM ACTIONS */
+
+.form-actions {
+  @apply flex justify-end gap-3 pt-4;
+}
+
+.secondary-btn {
+  @apply flex items-center justify-center gap-2 bg-slate-200 text-slate-700 px-5 py-3 rounded-xl hover:bg-slate-300 transition disabled:opacity-50;
+}
+
+.submit-btn {
+  @apply flex items-center justify-center gap-2 bg-indigo-600 text-white px-5 py-3 rounded-xl font-semibold hover:bg-indigo-700 disabled:opacity-50 transition;
+}
+
+.modal-action-btn {
+  @apply flex-1 flex items-center justify-center gap-2;
+}
+
+/* FOR DELETE OPTION */
+
+.delete-modal {
+  @apply max-w-md text-center;
+}
+
+.delete-icon {
+  @apply mx-auto w-16 h-16 bg-red-100 text-red-600 rounded-full flex items-center justify-center mb-4;
+}
+
+.delete-message {
+  @apply text-center text-slate-600 mb-6 leading-6;
+}
+
+.confirm-delete-btn {
+  @apply flex-1 flex items-center justify-center gap-2 bg-red-600 text-white px-5 py-3 rounded-xl hover:bg-red-700 transition font-semibold disabled:opacity-50;
+}
